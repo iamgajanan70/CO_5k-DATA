@@ -1,0 +1,6 @@
+{
+  "name": "CO-6k",
+  "description": "Student enrollment registry and API simulation sandbox for the Computer Engineering (CO) department.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
